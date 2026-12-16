@@ -1,14 +1,4 @@
-# Lily Point-Lines
 
-A single-file WebGL animation of a lily plant, rendered entirely using thousands of tiny points and thin lines against a black background.
-
-Built with native HTML, CSS, JavaScript, and WebGL, without external libraries or a build process.
-
-## Preview
-
-The following image illustrates the visual output of the project.
-
-![lilies-Lines preview](preview.png)
 
 ## What's in the Scene
 
